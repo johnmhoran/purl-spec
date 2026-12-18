@@ -40,5 +40,14 @@ jobs:
         with:
           python-version: "3.10"  # matches datamodel-codegen --target-python-version in Makefile
 
+      - name: Install dependencies
+        run: make conf
+
+      - name: Validate code and data formats
+        run: make check
+
+      - name: Format JSON files
+        run: make formatjson
+
       - name: Check test_case_id values and report issues
         run: python etc/scripts/check_tests.py tests
