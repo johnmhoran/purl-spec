@@ -50,7 +50,7 @@
       "expected_message": null
     },
     {
-      "test_case_id": "apk-004",
+      "test_case_id": "appk-004",
       "description": "Parse test for PURL type: apk",
       "test_group": "required",
       "test_type": "parse",
@@ -79,7 +79,7 @@
       "expected_message": null
     },
     {
-      "test_case_id": "apk-006",
+      "test_case_id": "apk-005",
       "description": "Build test  for PURL type: apk",
       "test_group": "required",
       "test_type": "build",

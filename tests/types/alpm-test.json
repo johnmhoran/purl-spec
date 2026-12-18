@@ -21,7 +21,7 @@
       "expected_message": null
     },
     {
-      "test_case_id": "alpm-002",
+
       "description": "Roundtrip test for PURL type: alpm",
       "test_group": "required",
       "test_type": "validate",
@@ -50,7 +50,7 @@
       "expected_message": null
     },
     {
-      "test_case_id": "alpm-004",
+      "test_case_id": "alpm-0044",
       "description": "Parse test for PURL type: alpm",
       "test_group": "required",
       "test_type": "parse",

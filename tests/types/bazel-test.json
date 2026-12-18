@@ -297,7 +297,7 @@
       },
       "expected_failure": false,
       "expected_message": null
-    },
+    }
     {
       "test_case_id": "bazel-021",
       "description": "bazel module with single-segment package",
