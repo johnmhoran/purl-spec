@@ -12,7 +12,7 @@
       "expected_message": null
     },
     {
-      "test_case_id": "bazel-002",
+
       "description": "bazel module with default registry",
       "test_group": "required",
       "test_type": "parse",
@@ -31,7 +31,7 @@
       "expected_message": null
     },
     {
-      "test_case_id": "bazel-003",
+      "test_case_id": "bazell-003",
       "description": "bazel module with default registry",
       "test_group": "required",
       "test_type": "build",
