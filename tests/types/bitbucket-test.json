@@ -83,7 +83,7 @@
       "expected_message": null
     },
     {
-      "test_case_id": "bitbucket-007",
+      "test_case_id": "bitbucket-0077",
       "description": "Build test  for PURL type: bitbucket",
       "test_group": "required",
       "test_type": "build",
